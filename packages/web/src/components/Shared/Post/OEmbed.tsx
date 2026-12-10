@@ -24,7 +24,9 @@ const OEmbed = ({ url }: OEmbedProps) => {
   const hostname = parsedUrl.hostname;
 
   const isYouTube =
-    hostname.startsWith("youtube.com") || hostname.startsWith("youtu.be");
+    hostname.startsWith("youtube.com") ||
+    hostname.startsWith("www.youtube.com") ||
+    hostname.startsWith("youtu.be");
   const isSpotify =
     hostname.startsWith("spotify.com") ||
     hostname.startsWith("open.spotify.com");

@@ -84,7 +84,11 @@ export const getOembed = async (
       return fetchLinkPreviewViaProxy(url);
     }
 
-    if (hostname.startsWith("youtube.com") || hostname.startsWith("youtu.be")) {
+    if (
+      hostname.startsWith("youtube.com") ||
+      hostname.startsWith("www.youtube.com") ||
+      hostname.startsWith("youtu.be")
+    ) {
       oembedUrl = `${youtubeEmbedUrl}${url}`;
     } else if (
       hostname.startsWith("twitter.com") ||
